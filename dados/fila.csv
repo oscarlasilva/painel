@@ -1,6 +1,8 @@
 Período,Tipo,Data base,Fila anterior,Entrada,Permanecem,Saída,Fila final,Dias úteis,Média de Espera (dias),Máxima Espera (dias)
-10-2026,Especializada,07/10/2026,192,,,,,,,
-10-2026,APS,07/10/2026,189,,,,,,,
+11-2026,Especializada,09/11/2026,203,,,,,,,
+11-2026,APS,09/11/2026,203,,,,,,,
+10-2026,Especializada,07/10/2026,192,67,136,56,203,19,"64,4",187
+10-2026,APS,07/10/2026,189,53,145,39,203,20,91,279
 09-2026,Especializada,09/09/2026,145,109,106,62,192,20,"55,1",173
 09-2026,APS,09/09/2026,207,41,150,59,189,20,"88,1",246
 08-2026,Especializada,09/08/2026,157,85,97,97,145,22,"67,3",156
